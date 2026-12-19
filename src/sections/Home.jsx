@@ -210,7 +210,7 @@ export default function Home() {
               </a>
 
               <a
-                href="/Lovish_Menaria_Resume_Final_Updated.pdf"
+                href="/Lovish%20Menaria%20Resume.pdf"
                 download
                 className="
                   min-w-[180px]

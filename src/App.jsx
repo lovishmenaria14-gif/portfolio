@@ -1,3 +1,4 @@
+
 import CustomCursor from "./components/CustomCursor";
 import IntroAnimation from "./components/IntroAnimation";
 import Navbar from "./components/Navbar";
@@ -10,8 +11,8 @@ import Home from "./sections/Home";
 import Project from "./sections/Projects";
 import Skills from "./sections/Skills";
 import Testimonials from "./sections/Testimonials";
-import React from "react";
-import { useState } from "react";
+import Sponsor from "./sections/Sponsor";
+import React, { useState } from "react";
 
 export default function App() {
   const [introDone, setIntroDone] = useState(false);
@@ -27,6 +28,10 @@ export default function App() {
         <Project />
         <Experience />
         <Testimonials />
+
+        {/* GitHub Sponsors Section */}
+        <Sponsor />
+
         <Contact />
         <Footer />
       </div>
